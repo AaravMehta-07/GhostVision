@@ -1,0 +1,34 @@
+----------------------------------------------------
+GitHub Repository Setup Details for GhostVision
+----------------------------------------------------
+
+REPOSITORY NAME:
+GhostVision
+
+SHORT DESCRIPTION:
+An advanced Deep Learning framework utilizing a conditional GAN (UNet & PatchDiscriminator) to translate Thermal imagery into high-fidelity RGB visible-light images.
+
+TOPICS / TAGS (Add these to the repository "About" section):
+- deep-learning
+- computer-vision
+- pytorch
+- gan
+- generative-adversarial-network
+- image-translation
+- thermal-imaging
+- pix2pix
+- unet
+- perceptual-loss
+
+----------------------------------------------------
+Next Steps for Uploading:
+----------------------------------------------------
+1. Go to github.com and create a new repository named "GhostVision" (leave "Initialize with README" unchecked).
+2. Open your terminal in `c:\Aarav\Code\GhostVision`.
+3. Run the following commands:
+   git init
+   git add .
+   git commit -m "Initial commit: GhostVision Thermal-to-RGB GAN"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/GhostVision.git
+   git push -u origin main
